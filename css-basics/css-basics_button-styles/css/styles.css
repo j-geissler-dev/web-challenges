@@ -31,18 +31,34 @@ button {
 Make sure not to put your code into the comments, because then nothing will happen. */
 
 .button1 {
+  border: 2px solid black;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: red;
+  border-color: grey;
   /* Style me! Change my border, set a border radius or try out other styles. :) */
 }
 
 .button2 {
+  background-color: lightseagreen;
+  color: darkblue;
   /* Style me! Change my color or background-color, or both! You can experiment with different color formats here, like HEX, RGB, etc. */
 }
 
 .button3 {
+  font-family: "Segoe UI";
+  font-size: 25px;
+  background-color: yellowgreen;
+  border-radius: 10px;
+  border-color: orange;
   /* Style me! You can test out changing the font, font size, ...*/
 }
 
 .button4 {
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  border-radius: 6px;
+
   /* Style me! Can you add a shadow to this button? Try playing around with shadow properties - you can even change the shadow color, size, and more. */
 }
 
