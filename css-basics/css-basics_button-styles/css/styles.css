@@ -38,6 +38,8 @@ Make sure not to put your code into the comments, because then nothing will happ
 }
 
 .button2 {
+  background-color: lightseagreen;
+  color: darkblue;
   /* Style me! Change my color or background-color, or both! You can experiment with different color formats here, like HEX, RGB, etc. */
 }
 
