@@ -34,6 +34,8 @@ Make sure not to put your code into the comments, because then nothing will happ
   border: 2px solid black;
   border-radius: 6px;
   cursor: pointer;
+  background-color: red;
+  border-color: grey;
   /* Style me! Change my border, set a border radius or try out other styles. :) */
 }
 
@@ -44,6 +46,11 @@ Make sure not to put your code into the comments, because then nothing will happ
 }
 
 .button3 {
+  font-family: "Segoe UI";
+  font-size: 25px;
+  background-color: yellowgreen;
+  border-radius: 10px;
+  border-color: orange;
   /* Style me! You can test out changing the font, font size, ...*/
 }
 
