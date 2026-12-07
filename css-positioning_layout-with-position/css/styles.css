@@ -20,6 +20,7 @@ body {
   padding: 10px 30px;
   position: fixed;
   top: 0px;
+  z-index: 80;
 }
 
 .header__subheading {
@@ -67,10 +68,6 @@ body {
   right: 0;
 }
 
-/**
- * Position the go-to-top button so that it covers all other elements, ensuring it is always visible
- * and remains fixed in place when the document is scrolled.
- */
 .goto-top {
   text-decoration: none;
   color: #f9f9f9;
@@ -78,4 +75,7 @@ body {
   border-radius: 5px;
   background-color: #ff4a11;
   box-shadow: 0 6px 8px rgba(0, 0, 0, 0.4);
+  position: sticky;
+  bottom: 50px;
+  z-index: 100;
 }
