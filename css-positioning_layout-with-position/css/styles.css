@@ -13,11 +13,6 @@ body {
   padding: 100px 0;
 }
 
-/**
- *
- * Place the header at the top of the viewport and make sure, that it remains there when the
- * document is scrolled.
- */
 .header {
   background: #370182;
   color: #ffffff;
@@ -36,15 +31,12 @@ body {
   margin: 0;
 }
 
-/**
- *
- * Place the footer at the bottom of the viewport and make sure, that it remains there when the
- * document is scrolled.
- */
 .footer {
   height: 48px;
   color: #ffffff;
   background: #370182;
+  position: fixed;
+  bottom: 0;
 }
 
 /**
