@@ -106,6 +106,12 @@ h1 {
   height: 100px;
 }
 
+@media (prefers-color-scheme: dark) {
+  .box--four {
+    background-color: darkgray;
+  }
+}
+
 .box--five {
   width: 100%;
 }
