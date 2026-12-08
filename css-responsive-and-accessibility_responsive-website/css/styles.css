@@ -255,5 +255,25 @@ CSS based on conditions such as viewport width, etc. */
 
 /* Media Query Desktop */
 /* --- */
+@media (min-width: 1024px) {
+  .card-section {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .product-card,
+  .intro-text {
+    width: 45%;
+    flex-basis: 45%;
+  }
+
+  .--forest {
+    width: calc(90 + var(--gap));
+    flex-basis: calc(90% + var(--gap));
+  }
+}
 /* Replace this comment with your media query. */
 /* --- */
