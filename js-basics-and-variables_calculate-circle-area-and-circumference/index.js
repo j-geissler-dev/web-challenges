@@ -16,3 +16,8 @@ How can you calculate the area and circumference of a pizza - oops, I mean a cir
 
 /* 1. */
 const pizzaRadius = 15;
+console.log(`Your pizza has a ${pizzaRadius * 2} cm diameter.`);
+
+/* 2. */
+const pizzaArea = Math.PI * pizzaRadius ** 2;
+console.log("That is " + pizzaArea + " square centimeters to eat.");
