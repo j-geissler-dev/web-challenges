@@ -31,3 +31,10 @@ console.log("You`ve been practicing for: " + daysPracticing + " days");
 const remainingDays = (10 - Number(process.argv[2])) * 365;
 
 console.log("Only " + remainingDays + " days to reach your 10-year milestone");
+
+/* 3. */
+const milestonePercentage = (Number(process.argv[2]) / 10) * 100;
+
+console.log(
+  "You have completed " + milestonePercentage + " % of your milestone",
+);
