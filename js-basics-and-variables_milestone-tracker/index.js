@@ -26,3 +26,8 @@ console.log("You've been practicing for: " + yearsPracticing + " years");
 const daysPracticing = Number(process.argv[2]) * 365;
 
 console.log("You`ve been practicing for: " + daysPracticing + " days");
+
+/* 2. */ /* was wenn - ? */
+const remainingDays = (10 - Number(process.argv[2])) * 365;
+
+console.log("Only " + remainingDays + " days to reach your 10-year milestone");
