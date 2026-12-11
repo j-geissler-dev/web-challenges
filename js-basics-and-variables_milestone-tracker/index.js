@@ -38,3 +38,8 @@ const milestonePercentage = (Number(process.argv[2]) / 10) * 100;
 console.log(
   "You have completed " + milestonePercentage + " % of your milestone",
 );
+
+/* 4. */
+const fullDays = daysPracticing / 24;
+
+console.log("You have practiced " + fullDays + " full days");
