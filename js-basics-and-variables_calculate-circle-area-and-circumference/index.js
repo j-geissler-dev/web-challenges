@@ -24,6 +24,10 @@ console.log("That is " + pizzaArea + " square centimeters to eat.");
 
 /* 3. */
 const pizzaCircumference = 2 * Math.PI * pizzaRadius;
+console.log("You have " + pizzaCircumference + " centimeters of crust to eat.");
+
+/* 4. */
+console.clear();
 console.log(
-  "You have " + pizzaCircumference + " centimeters of pizza edge to eat.",
+  `You have ${pizzaArea} square centimeters to eat, with ${pizzaCircumference} centimeters of delicious crust.`,
 );
