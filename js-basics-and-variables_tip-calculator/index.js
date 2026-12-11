@@ -10,6 +10,10 @@ console.clear();
 
 const totalCost = mealCost + tipAmount;
 console.log(totalCost);
+
+console.log(`Meal costs are ${mealCost} €.
+Tip amount is ${tipAmount} €.
+Total costs are ${totalCost} €.`);
 /*
 Create a program that calculates the total cost of a meal, including tip, 
 based on the cost of the meal and the percentage of the tip.
