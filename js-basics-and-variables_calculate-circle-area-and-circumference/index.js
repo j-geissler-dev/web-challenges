@@ -21,3 +21,9 @@ console.log(`Your pizza has a ${pizzaRadius * 2} cm diameter.`);
 /* 2. */
 const pizzaArea = Math.PI * pizzaRadius ** 2;
 console.log("That is " + pizzaArea + " square centimeters to eat.");
+
+/* 3. */
+const pizzaCircumference = 2 * Math.PI * pizzaRadius;
+console.log(
+  "You have " + pizzaCircumference + " centimeters of pizza edge to eat.",
+);
