@@ -5,6 +5,11 @@ const tipPercentage = 10;
 /* 2. */
 const tipAmount = (mealCost * tipPercentage) / 100;
 console.log(tipAmount);
+
+console.clear();
+
+const totalCost = mealCost + tipAmount;
+console.log(totalCost);
 /*
 Create a program that calculates the total cost of a meal, including tip, 
 based on the cost of the meal and the percentage of the tip.
