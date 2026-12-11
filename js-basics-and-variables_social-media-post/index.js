@@ -12,7 +12,7 @@ console.clear();
 // --v-- write your code here --v--
 const title = "News";
 const text = "These are todays social media news.";
-const likes = 25;
+let likes = 25;
 const author = "Myself";
 const isReported = true;
 // --^-- write your code here --^--
@@ -22,5 +22,10 @@ const isReported = true;
 */
 
 // --v-- write your code here --v--
-
+console.log(title);
+console.log(text);
+likes++;
+console.log(likes);
+console.log(author);
+console.log(isReported);
 // --^-- write your code here --^--
