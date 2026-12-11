@@ -31,3 +31,6 @@ console.clear();
 console.log(
   `You have ${pizzaArea} square centimeters to eat, with ${pizzaCircumference} centimeters of delicious crust.`,
 );
+
+/* 5. */
+/* similiar to 4. ? */
