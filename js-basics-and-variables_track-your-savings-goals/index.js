@@ -1,9 +1,12 @@
 console.clear();
-
+/* 1. */
 const startingBalance = 2000;
 const monthlyContribution = 400;
 const months = 12;
 
+/* 2. */
+const totalSavings = startingBalance + monthlyContribution * months;
+console.log(totalSavings);
 /*
 Let's build a small program to track your savings goals!
 
