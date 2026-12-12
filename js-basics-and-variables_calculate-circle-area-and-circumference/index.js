@@ -31,6 +31,10 @@ console.clear();
 console.log(
   `You have ${pizzaArea} square centimeters to eat, with ${pizzaCircumference} centimeters of delicious crust.`,
 );
+/* !!! or !!! */
+console.clear();
+const pizzaText = `You have ${pizzaArea} square centimeters to eat, with ${pizzaCircumference} centimeters of delicious crust.`;
+console.log(pizzaText);
 
 /* 5. */
 /* similiar to 4. ? */
