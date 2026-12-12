@@ -40,6 +40,6 @@ console.log(
 );
 
 /* 4. */
-const fullDays = daysPracticing / 24;
+const fullDaysPracticing = daysPracticing / 24;
 
-console.log("You have practiced " + fullDays + " full days");
+console.log("You have practiced " + fullDaysPracticing + " full days");
