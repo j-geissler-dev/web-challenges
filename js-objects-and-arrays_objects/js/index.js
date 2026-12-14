@@ -8,6 +8,7 @@ const personWithNameAgeEmail = {
   age: "39",
   email: "jo@mail.de",
 };
+console.log(personWithNameAgeEmail);
 
 // EXERCISE 2
 // Set the values of `nameOfAlex` and `ageOfAlex` to match the corresponding values in the `personAlex` object.
@@ -19,6 +20,8 @@ const personAlex = {
 
 const nameOfAlex = "Alex";
 const ageOfAlex = "24";
+console.clear();
+console.log(personAlex);
 
 // EXERCISE 3
 // Change the `name` to "Alex" and `age` to "35" by updating the `personToChange`object: `person.existingProperty = newValue`.
@@ -29,6 +32,8 @@ const personToChange = {
 };
 personToChange.name = "Alex";
 personToChange.age = 35;
+console.clear();
+console.log(personToChange);
 
 // EXERCISE 4
 // Add the properties `age` with value "5" and `breed` with value "husky" to the `petPluto` object: `pet.newProperty = newValue`.
@@ -37,6 +42,11 @@ const petPluto = {
   name: "Pluto",
   species: "dog",
 };
+petPluto.age = 5;
+petPluto.breed = "husky";
+
+console.clear();
+console.log(petPluto);
 
 export {
   personWithNameAgeEmail,
