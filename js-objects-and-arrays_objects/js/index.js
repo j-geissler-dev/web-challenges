@@ -19,7 +19,7 @@ const personAlex = {
 };
 
 const nameOfAlex = "Alex";
-const ageOfAlex = "24";
+const ageOfAlex = 24;
 console.clear();
 console.log(personAlex);
 
