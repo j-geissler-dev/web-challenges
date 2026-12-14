@@ -1,6 +1,6 @@
 console.clear();
 
-const operand1 = 12;
+let operand1 = 12;
 const operand2 = 4;
 
 // ----- Mathematical Operations -----
@@ -82,5 +82,28 @@ Step 2: Add event listeners to update `operand1` based on the button clicked. Lo
 */
 
 // --v-- write your code here --v--
-
+increaseByOneButton.addEventListener("click", () => {
+  const increaseByOneResult = operand1++;
+  console.log(increaseByOneResult);
+});
+increaseByFiveButton.addEventListener("click", () => {
+  const increaseByFiveResult = (operand1 += 5);
+  console.log(increaseByFiveResult);
+});
+decreaseByOneButton.addEventListener("click", () => {
+  const decreaseByOneResult = operand1--;
+  console.log(decreaseByOneResult);
+});
+decreaseByFiveButton.addEventListener("click", () => {
+  const decreaseByFiveResult = (operand1 -= 5);
+  console.log(decreaseByFiveResult);
+});
+multiplyByTwoButton.addEventListener("click", () => {
+  const multiplyByTwoResult = (operand1 *= 2);
+  console.log(multiplyByTwoResult);
+});
+divideByTwoButton.addEventListener("click", () => {
+  const divideByTwoResult = (operand1 /= 2);
+  console.log(divideByTwoResult);
+});
 // --^-- write your code here --^--
