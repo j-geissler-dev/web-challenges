@@ -47,6 +47,10 @@ console.log(nestedNumber);
 
 const petsWithPush = ["dog", "cat", "rabbit"];
 
+petsWithPush.push("rat");
+console.clear();
+console.log(petsWithPush);
+
 // EXERCISE 7
 // Use the `.pop()` method to remove the last item from `fruitsWithPop`.
 
