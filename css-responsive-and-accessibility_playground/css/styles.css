@@ -108,7 +108,7 @@ h1 {
 
 @media (prefers-color-scheme: dark) {
   .box--four {
-    background-color: darkgray;
+    background-color: blue;
   }
 }
 
