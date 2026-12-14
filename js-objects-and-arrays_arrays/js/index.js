@@ -28,6 +28,11 @@ console.log(firstNumber);
 
 const fruits = ["apple", "banana", "grapefruit"];
 
+fruits[0] = "mango";
+
+console.clear();
+console.log(fruits);
+
 // EXERCISE 5
 // Set the value of `nestedNumber` to the fourth number in the `nestedNumbers` array using bracket notation.
 
