@@ -7,7 +7,7 @@ const people = [
     parents: { mothersName: "Mona", fathersName: "Abe" },
     pet: { animal: "dog", name: "Santa's Little Helper" },
     friend: { name: "Moe Szyslak", work: "owner of Moes Tavern" },
-    "other friends": ["Barney Gumble", "Carl Carlson", "Lenny Leonard"],
+    otherFriends: ["Barney Gumble", "Carl Carlson", "Lenny Leonard"],
     color_cloth: "white",
   },
   {
@@ -52,10 +52,15 @@ const people = [
 
 const nameOfFirstPerson = people[0].name;
 
+console.log(nameOfFirstPerson);
+
 // EXERCISE 2
 // Set the variable `homersOtherFriends` to the other friends of Homer.
 
-const homersOtherFriends = "change me";
+const homersOtherFriends = people[0].otherFriends;
+
+console.clear();
+console.log(homersOtherFriends);
 
 // EXERCISE 3
 // Set the variable `ageOfThirdPerson` to the age of the third person.
