@@ -59,10 +59,15 @@ const fruitsWithPop = ["apple", "banana", "mango"];
 fruitsWithPop.pop("mango");
 console.clear();
 console.log(fruitsWithPop);
+
 // EXERCISE 8
 // Use the `.unshift()` array method to add "hamster" to the beginning of `unshiftedPets`.
 
 const unshiftedPets = ["dog", "cat", "rabbit"];
+
+unshiftedPets.unshift("hamster");
+console.clear();
+console.log(unshiftedPets);
 
 // EXERCISE 9
 // Use the `.shift()` method to remove the first item from `shiftedFruits`.
