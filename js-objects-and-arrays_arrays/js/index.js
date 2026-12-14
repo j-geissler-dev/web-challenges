@@ -56,7 +56,7 @@ console.log(petsWithPush);
 
 const fruitsWithPop = ["apple", "banana", "mango"];
 
-fruitsWithPop.pop("mango");
+fruitsWithPop.pop(fruitsWithPop[2]);
 console.clear();
 console.log(fruitsWithPop);
 
@@ -73,6 +73,10 @@ console.log(unshiftedPets);
 // Use the `.shift()` method to remove the first item from `shiftedFruits`.
 
 const shiftedFruits = ["apple", "banana", "mango"];
+
+shiftedFruits.shift(shiftedFruits[0]);
+console.clear();
+console.log(shiftedFruits);
 
 export {
   exampleArray,
