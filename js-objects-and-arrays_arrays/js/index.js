@@ -56,6 +56,9 @@ console.log(petsWithPush);
 
 const fruitsWithPop = ["apple", "banana", "mango"];
 
+fruitsWithPop.pop("mango");
+console.clear();
+console.log(fruitsWithPop);
 // EXERCISE 8
 // Use the `.unshift()` array method to add "hamster" to the beginning of `unshiftedPets`.
 
