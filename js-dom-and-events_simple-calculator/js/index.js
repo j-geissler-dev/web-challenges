@@ -43,7 +43,30 @@ For each operation (add, subtract, multiply, divide, exponent, and modulo):
 */
 
 // --v-- write your code here --v--
-
+addButton.addEventListener("click", () => {
+  const addResult = operand1 + operand2;
+  console.log(addResult);
+});
+subtractButton.addEventListener("click", () => {
+  const subtractResult = operand1 - operand2;
+  console.log(subtractResult);
+});
+multiplyButton.addEventListener("click", () => {
+  const multiplyResult = operand1 * operand2;
+  console.log(multiplyResult);
+});
+divideButton.addEventListener("click", () => {
+  const divideResult = operand1 / operand2;
+  console.log(divideResult);
+});
+exponentButton.addEventListener("click", () => {
+  const exponentResult = operand1 ** operand2;
+  console.log(exponentResult);
+});
+moduloButton.addEventListener("click", () => {
+  const moduloResult = operand1 % operand2;
+  console.log(moduloResult);
+});
 // --^-- write your code here --^--
 
 // ----- Update the First Operand -----
