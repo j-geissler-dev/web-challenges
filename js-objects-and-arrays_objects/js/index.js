@@ -27,6 +27,8 @@ const personToChange = {
   name: "Kim",
   age: 24,
 };
+personToChange.name = "Alex";
+personToChange.age = 35;
 
 // EXERCISE 4
 // Add the properties `age` with value "5" and `breed` with value "husky" to the `petPluto` object: `pet.newProperty = newValue`.
