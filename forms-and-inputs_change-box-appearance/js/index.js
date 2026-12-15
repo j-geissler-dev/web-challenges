@@ -16,4 +16,6 @@ inputRadius.addEventListener("input", () => {
     box.style.borderRadius = inputRadius.value + "px";
   }
 });
-inputRotation.addEventListener("click", () => {});
+inputRotation.addEventListener("input", () => {
+  box.style.transform = `rotate(${inputRotation.value}deg)`;
+});
