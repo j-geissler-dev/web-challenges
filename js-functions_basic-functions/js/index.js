@@ -11,8 +11,8 @@ console.clear();
 // --v-- write your code here --v--
 const bookTitle = "JS Coding Bible";
 const bookAuthor = "Mister Code";
-const bookRating = 9.3;
-const bookCopiesSold = 1130087;
+let bookRating = 9.3;
+let bookSales = 1130087;
 // --^-- write your code here --^--
 
 /*
@@ -30,6 +30,18 @@ Then:
 */
 
 // --v-- write your code here --v--
+console.log("Title:", bookTitle);
+console.log("Author:", bookAuthor);
+console.log("Rating:", bookRating);
+console.log("Sales:", bookSales);
+
+bookSales += 1;
+bookRating = 8.9;
+
+console.log("Title:", bookTitle);
+console.log("Author:", bookAuthor);
+console.log("Rating:", bookRating);
+console.log("Sales:", bookSales);
 
 // --^-- write your code here --^--
 
