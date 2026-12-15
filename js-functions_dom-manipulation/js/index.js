@@ -48,3 +48,7 @@ grayButton.addEventListener("click", () => {
 function removeAllColors() {
   box.classList.remove("red", "blue", "green", "gray");
 }
+
+function addColor(className) {
+  box.classList.add(className);
+}
