@@ -1,9 +1,13 @@
 console.clear();
 
-const color = document.querySelector('[data-js="input-color"]');
-const radius = document.querySelector('[data-js="input-radius]');
-const rotation = document.querySelector('[data-js="input-rotation]');
+const inputColor = document.querySelector('[data-js="input-color"]');
+const inputRadius = document.querySelector('[data-js="input-radius]');
+const inputRotation = document.querySelector('[data-js="input-rotation]');
+const box = document.querySelector('[data-js="box"]');
 
-color.addEventListener("click", () => {});
-radius.addEventListener("click", () => {});
-rotation.addEventListener("click", () => {});
+inputColor.addEventListener("input", () => {
+  box.style.backgroundColor = `hsl(${inputColor.value}, 100%, 50%)`;
+});
+
+inputRadius.addEventListener("click", () => {});
+inputRotation.addEventListener("click", () => {});
