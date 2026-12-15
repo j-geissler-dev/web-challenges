@@ -55,7 +55,6 @@ console.log("Sales:", bookSales);
 */
 
 // --v-- write your code here --v--
-console.clear();
 
 function logBookData() {
   console.log("Title:", bookTitle);
