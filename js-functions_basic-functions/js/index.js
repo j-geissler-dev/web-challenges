@@ -55,5 +55,20 @@ console.log("Sales:", bookSales);
 */
 
 // --v-- write your code here --v--
+console.clear();
 
+function logBookData() {
+  console.log("Title:", bookTitle);
+  console.log("Author:", bookAuthor);
+  console.log("Rating:", bookRating);
+  console.log("Sales:", bookSales);
+}
+
+logBookData();
+
+bookSales += 1;
+logBookData();
+
+bookSales += 1;
+logBookData();
 // --^-- write your code here --^--
