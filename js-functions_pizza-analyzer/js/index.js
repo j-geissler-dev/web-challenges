@@ -30,5 +30,5 @@ function calculatePizzaGain(diameter1, diameter2) {
 }
 
 // Task 2: Define the function `updatePizzaDisplay` here
-
+function updatePizzaDisplay(pizzaElement, newSize) {}
 // Task 3: Define the function `updateOutputColor` here
