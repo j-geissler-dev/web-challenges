@@ -7,6 +7,8 @@ form.addEventListener("submit", (event) => {
   const formData = new FormData(event.target);
   const data = Object.fromEntries(formData);
   console.log(data);
-  form.reset();
+  const ageBadnessSum = Number(data.age) + Number(data.badness);
+  console.log(`The age-badness-sum of ${data.firstName} is ${ageBadnessSum}`);
   form.elements.firstName.focus();
+  form.reset();
 });
