@@ -37,4 +37,10 @@ function updatePizzaDisplay(pizzaElement, newSize) {
   pizzaElement.style.width = newDisplaySize + "px";
 }
 // Task 3: Define the function `updateOutputColor` here
-function updateOutputColor(size1, size2) {}
+function updateOutputColor(size1, size2) {
+  if (Number(size1) <= Number(size2)) {
+    outputSection.style.backgroundColor = "var(--green)";
+  } else {
+    outputSection.style.backgroundColor = "var(--red)";
+  }
+}
