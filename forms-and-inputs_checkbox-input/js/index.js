@@ -11,14 +11,28 @@ function hideTosError() {
 function showTosError() {
   tosError.removeAttribute("hidden");
 }
+hideTosError();
 
 form.addEventListener("submit", (event) => {
   event.preventDefault();
 
   // --v-- write your code here --v--
-
+  if (!tosCheckbox.checked) {
+    showTosError();
+    return;
+  } else {
+    hideTosError();
+  }
   // --^-- write your code here --^--
 
   // eslint-disable-next-line no-alert
   alert("Form submitted");
+});
+
+tosCheckbox.addEventListener("input", () => {
+  if (tosCheckbox.checked) {
+    hideTosError();
+  } else {
+    showTosError();
+  }
 });
