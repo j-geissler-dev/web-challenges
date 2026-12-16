@@ -21,6 +21,8 @@ function calculatePizzaGain(diameter1, diameter2) {
   const areaPizza1 = (diameter1 / 2) ** 2 * Math.PI;
   const areaPizza2 = (diameter2 / 2) ** 2 * Math.PI;
   const areaPizzaGain = ((areaPizza2 - areaPizza1) / areaPizza1) * 100;
+
+  output.textContent = Math.round(areaPizzaGain);
 }
 // Task 2: Define the function `updatePizzaDisplay` here
 
