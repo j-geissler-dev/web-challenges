@@ -37,3 +37,4 @@ function updatePizzaDisplay(pizzaElement, newSize) {
   pizzaElement.style.width = newDisplaySize + "px";
 }
 // Task 3: Define the function `updateOutputColor` here
+function updateOutputColor(size1, size2) {}
