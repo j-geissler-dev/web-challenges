@@ -11,4 +11,5 @@ function calculateScrollPercentage() {
 
 document.addEventListener("scroll", () => {
   const percentage = calculateScrollPercentage();
+  progressBar.style.width = percentage + "%";
 });
