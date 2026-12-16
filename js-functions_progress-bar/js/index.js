@@ -8,3 +8,5 @@ function calculateScrollPercentage() {
 
   return progressPercentage;
 }
+
+document.addEventListener("scroll", () => {});
