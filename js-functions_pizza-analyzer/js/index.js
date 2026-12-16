@@ -17,7 +17,10 @@ pizzaInput2.addEventListener("input", () => {
 });
 
 // Task 1: Define the function `calculatePizzaGain` here
-function calculatePizzaGain(diameter1, diameter2) {}
+function calculatePizzaGain(diameter1, diameter2) {
+  const areaPizza1 = (diameter1 / 2) ** 2 * Math.PI;
+  const areaPizza2 = (diameter2 / 2) ** 2 * Math.PI;
+}
 // Task 2: Define the function `updatePizzaDisplay` here
 
 // Task 3: Define the function `updateOutputColor` here
