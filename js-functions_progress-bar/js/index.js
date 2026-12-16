@@ -9,4 +9,6 @@ function calculateScrollPercentage() {
   return progressPercentage;
 }
 
-document.addEventListener("scroll", () => {});
+document.addEventListener("scroll", () => {
+  const percentage = calculateScrollPercentage();
+});
