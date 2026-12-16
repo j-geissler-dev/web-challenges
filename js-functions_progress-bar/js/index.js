@@ -2,4 +2,9 @@ console.clear();
 
 const progressBar = document.querySelector('[data-js="progress-bar"]');
 
-function calculateScrollPercentage() {}
+function calculateScrollPercentage() {
+  const progressPercentage =
+    (window.scrollY / (document.body.clientHeight - window.innerHeight)) * 100;
+
+  return progressPercentage;
+}
