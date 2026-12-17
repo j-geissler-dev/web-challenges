@@ -10,3 +10,14 @@ likeButton.addEventListener("click", handleLikeButtonClick);
 
 // Exercise:
 // Use document.createElement() and append another social media post to the body.
+
+const newArticle = document.createElement("article");
+newArticle.classList.add("post");
+const newPhrase = document.createElement("p");
+newPhrase.classList.add("post__content");
+const newFooter = document.createElement("footer");
+newFooter.classList.add("post__footer");
+const newSpan = document.createElement("span");
+newSpan.classList.add("post__username");
+const newButton = document.createElement("button");
+newButton.classList.add("post__button");
