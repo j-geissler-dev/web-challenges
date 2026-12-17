@@ -27,3 +27,8 @@ newButton.classList.add("post__button");
 newButton.textContent = "♥ Like";
 newButton.type = "button";
 newButton.addEventListener("click", handleLikeButtonClick);
+
+newFooter.append(newSpan, newButton);
+newArticle.append(newPhrase, newFooter);
+
+document.body.append(newArticle);
