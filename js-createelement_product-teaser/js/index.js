@@ -38,3 +38,8 @@ newProduct.innerHTML = `<section class="product__body">
       </footer>`;
 
 document.body.append(newProduct);
+
+const buyButton = newProduct.querySelector(".product__buy-button");
+buyButton.addEventListener("click", (event) => {
+  console.log(name, price);
+});
