@@ -13,5 +13,7 @@ addButton.addEventListener("click", () => {
 });
 
 clearButton.addEventListener("click", () => {
+  toastContainer.innerHTML = "";
+  // ? alternativ: toastContainer.textContent = "";
   // Exercise: Clear the stack of toast messages
 });
